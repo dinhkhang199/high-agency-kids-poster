@@ -1,0 +1,310 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 2400" width="1800" height="2400">
+  <title id="poster-title">High Agency for Kids</title><desc id="poster-desc">A field guide to asking questions, testing ideas, and getting unstuck.</desc><defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff8eb"/>
+      <stop offset="55%" stop-color="#f7eed8"/>
+      <stop offset="100%" stop-color="#f0e2c3"/>
+    </linearGradient>
+    <linearGradient id="navyCard" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14233c"/>
+      <stop offset="100%" stop-color="#1e355b"/>
+    </linearGradient>
+    <linearGradient id="coralCard" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e9573f"/>
+      <stop offset="100%" stop-color="#d23f2a"/>
+    </linearGradient>
+    <pattern id="blueprintGrid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#14233c" stroke-opacity="0.06" stroke-width="1.5"/>
+    </pattern>
+    <filter id="cardShadow" x="-5%" y="-5%" width="112%" height="114%">
+      <feDropShadow dx="8" dy="10" stdDeviation="0" flood-color="#14233c" flood-opacity="1"/>
+    </filter>
+  </defs>
+
+  <!-- Background & Print Frame (18x24 inches @ 100u/in) -->
+  <rect width="1800" height="2400" fill="url(#sky)"/>
+  <rect width="1800" height="2400" fill="url(#blueprintGrid)"/>
+  <rect x="52" y="52" width="1696" height="2296" rx="28" fill="none" stroke="#14233c" stroke-width="10"/>
+  <rect x="70" y="70" width="1660" height="2260" rx="18" fill="none" stroke="#e9573f" stroke-width="3" stroke-dasharray="14 10"/>
+
+  <!-- Corner registration stars -->
+  <g fill="#b33e2e">
+    <circle cx="96" cy="96" r="10"/><circle cx="1704" cy="96" r="10"/>
+    <circle cx="96" cy="2304" r="10"/><circle cx="1704" cy="2304" r="10"/>
+  </g>
+
+  <!-- TOP HEADER BANNER -->
+  <g transform="translate(110, 108)">
+    <rect x="0" y="0" width="470" height="48" rx="24" fill="#14233c"/>
+    <text x="235" y="32" text-anchor="middle" font-family="'Trebuchet MS', 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="800" letter-spacing="3" fill="#ffd166">A FIELD GUIDE FOR KIDS</text>
+
+    <rect x="1150" y="0" width="430" height="48" rx="24" fill="#ffd166" stroke="#14233c" stroke-width="4"/>
+    <text x="1365" y="32" text-anchor="middle" font-family="'Trebuchet MS', 'Segoe UI', Arial, sans-serif" font-size="21" font-weight="800" letter-spacing="2" fill="#14233c">TRY ONE IDEA TODAY</text>
+
+    <text x="0" y="155" font-family="Georgia, 'Times New Roman', serif" font-size="116" font-weight="900" letter-spacing="-2" fill="#14233c">HIGH AGENCY</text>
+    <rect x="928" y="68" width="652" height="108" rx="20" fill="url(#coralCard)" stroke="#14233c" stroke-width="7"/>
+    <text x="1254" y="144" text-anchor="middle" font-family="'Trebuchet MS', 'Segoe UI', Arial, sans-serif" font-size="72" font-weight="900" letter-spacing="2" fill="#fff8eb">FOR KIDS!</text>
+
+    <text x="4" y="214" font-family="'Trebuchet MS', 'Segoe UI', Arial, sans-serif" font-size="31" font-weight="700" fill="#2a3f5f">When something feels stuck, ask a good question and try one small change.</text>
+  </g>
+
+  <!-- SECTION 1: THE 3 SUPERPOWERS + HERO ILLUSTRATION -->
+  <g transform="translate(110, 355)">
+    <!-- Left Card: The 3-Gear Engine -->
+    <rect x="0" y="0" width="940" height="465" rx="26" fill="url(#navyCard)" stroke="#14233c" stroke-width="7" filter="url(#cardShadow)"/>
+    <text x="42" y="58" font-family="'Trebuchet MS', 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="800" letter-spacing="3" fill="#ffd166">PART 1 · YOUR 3 SUPERPOWERS</text>
+    <text x="42" y="106" font-family="Georgia, serif" font-size="42" font-weight="900" fill="#fff8eb">Three ways to get unstuck</text>
+
+    <!-- Gear 1: Clear Thinking -->
+    <g transform="translate(42, 138)">
+      <rect x="0" y="0" width="270" height="286" rx="20" fill="#fff8eb" stroke="#ffd166" stroke-width="5"/>
+      <circle cx="135" cy="68" r="40" fill="#38bdf8" stroke="#14233c" stroke-width="5"/>
+      <!-- Lightbulb icon -->
+      <path d="M135 42 C119 42 110 54 114 68 C116 75 122 80 123 86 L147 86 C148 80 154 75 156 68 C160 54 151 42 135 42 Z" fill="#ffd166" stroke="#14233c" stroke-width="4"/>
+      <line x1="126" y1="93" x2="144" y2="93" stroke="#14233c" stroke-width="4" stroke-linecap="round"/>
+      <text x="135" y="142" text-anchor="middle" font-family="'Trebuchet MS', sans-serif" font-size="25" font-weight="900" fill="#14233c">CLEAR THINKING</text>
+      <text x="135" y="178" text-anchor="middle" font-family="'Trebuchet MS', sans-serif" font-size="20" font-weight="600" fill="#2a3f5f">Ask: "What is the</text>
+      <text x="135" y="206" text-anchor="middle" font-family="'Trebuchet MS', sans-serif" font-size="20" font-weight="600" fill="#2a3f5f">REAL problem here?"</text>
+      <text x="135" y="244" text-anchor="middle" font-family="'Trebuchet MS', sans-serif" font-size="18" font-weight="800" fill="#b33e2e">Say it in your own words.</text>
+    </g>
+
+    <!-- Gear 2: Bias to Action -->
+    <g transform="translate(335, 138)">
+      <rect x="0" y="0" width="270" height="286" rx="20" fill="#fff8eb" stroke="#ffd166" stroke-width="5"/>
+      <circle cx="135" cy="68" r="40" fill="#ffd166" stroke="#14233c" stroke-width="5"/>
+      <!-- Lightning bolt -->
+      <polygon points="141,38 117,71 134,71 127,98 155,63 137,63" fill="#b33e2e" stroke="#14233c" stroke-width="3.5" stroke-linejoin="round"/>
+      <text x="135" y="142" text-anchor="middle" font-family="'Trebuchet MS', sans-serif" font-size="25" font-weight="900" fill="#14233c">TRY A SMALL TEST</text>
+      <text x="135" y="178" text-anchor="middle" font-family="'Trebuchet MS', sans-serif" font-size="20" font-weight="600" fill="#2a3f5f">Run a tiny test</text>
+      <text x="135" y="206" text-anchor="middle" font-family="'Trebuchet MS', sans-serif" font-size="20" font-weight="600" fill="#2a3f5f">in the next 10 mins.</text>
+      <text x="135" y="244" text-anchor="middle" font-family="'Trebuchet MS', sans-serif" font-size="18" font-weight="800" fill="#b33e2e">What did you learn?</text>
+    </g>
+
+    <!-- Gear 3: Brave Disagreeability -->
+    <g transform="translate(628, 138)">
+      <rect x="0" y="0" width="270" height="286" rx="20" fill="#fff8eb" stroke="#ffd166" stroke-width="5"/>
+      <circle cx="135" cy="68" r="40" fill="#2ec4b6" stroke="#14233c" stroke-width="5"/>
+      <!-- Compass arrow -->
+      <polygon points="135,38 153,88 135,77 117,88" fill="#fff8eb" stroke="#14233c" stroke-width="3.5" stroke-linejoin="round"/>
+      <text x="135" y="142" text-anchor="middle" font-family="'Trebuchet MS', sans-serif" font-size="24" font-weight="900" fill="#14233c">BRAVE KINDNESS</text>
+      <text x="135" y="178" text-anchor="middle" font-family="'Trebuchet MS', sans-serif" font-size="20" font-weight="600" fill="#2a3f5f">Hear your friend out.</text>
+      <text x="135" y="206" text-anchor="middle" font-family="'Trebuchet MS', sans-serif" font-size="20" font-weight="600" fill="#2a3f5f">Then ask, "Could we</text>
+      <text x="135" y="244" text-anchor="middle" font-family="'Trebuchet MS', sans-serif" font-size="18" font-weight="800" fill="#b33e2e">try it another way?"</text>
+    </g>
+
+    <!-- Right Card: Visual Metaphor Illustration ("Build a Ladder Over Locked Doors") -->
+    <g transform="translate(976, 0)">
+      <rect x="0" y="0" width="604" height="465" rx="26" fill="#2ec4b6" stroke="#14233c" stroke-width="7" filter="url(#cardShadow)"/>
+      <!-- Clouds -->
+      <path d="M70 110 Q95 82 125 104 Q155 86 175 112 Z" fill="#fff8eb" opacity="0.9"/>
+      <path d="M425 90 Q452 65 480 88 Q505 74 525 95 Z" fill="#fff8eb" opacity="0.9"/>
+      <!-- Sun -->
+      <circle cx="515" cy="148" r="44" fill="#ffd166" stroke="#14233c" stroke-width="5"/>
+
+      <!-- Brick Wall ("Impossible / Closed") -->
+      <rect x="52" y="210" width="230" height="205" rx="8" fill="#d97757" stroke="#14233c" stroke-width="6"/>
+      <line x1="52" y1="260" x2="282" y2="260" stroke="#14233c" stroke-width="4"/>
+      <line x1="52" y1="310" x2="282" y2="310" stroke="#14233c" stroke-width="4"/>
+      <line x1="52" y1="360" x2="282" y2="360" stroke="#14233c" stroke-width="4"/>
+      <!-- Locked Door inside wall -->
+      <rect x="115" y="275" width="104" height="140" rx="50" fill="#5c3d2e" stroke="#14233c" stroke-width="6"/>
+      <rect x="128" y="308" width="78" height="34" rx="6" fill="#ffd166" stroke="#14233c" stroke-width="4"/>
+      <text x="167" y="332" text-anchor="middle" font-family="'Trebuchet MS', sans-serif" font-size="18" font-weight="900" fill="#14233c">LOCKED</text>
+
+      <!-- Kid Explorer flying Wright-brothers cardboard glider + rope ladder over wall! -->
+      <g transform="translate(265, 110)">
+        <!-- Glider wings -->
+        <polygon points="15,92 265,38 295,78 45,132" fill="#ffd166" stroke="#14233c" stroke-width="6" stroke-linejoin="round"/>
+        <polygon points="38,136 275,85 292,115 55,165" fill="#b33e2e" stroke="#14233c" stroke-width="6" stroke-linejoin="round"/>
+        <line x1="95" y1="78" x2="108" y2="148" stroke="#14233c" stroke-width="5"/>
+        <line x1="210" y1="53" x2="223" y2="123" stroke="#14233c" stroke-width="5"/>
+        <!-- Smiling Kid Pilot -->
+        <circle cx="162" cy="86" r="28" fill="#f7c59f" stroke="#14233c" stroke-width="5"/>
+        <!-- Aviator goggles -->
+        <rect x="140" y="68" width="20" height="14" rx="5" fill="#38bdf8" stroke="#14233c" stroke-width="3.5"/>
+        <rect x="164" y="68" width="20" height="14" rx="5" fill="#38bdf8" stroke="#14233c" stroke-width="3.5"/>
+        <path d="M151 97 Q162 108 174 97" fill="none" stroke="#14233c" stroke-width="4" stroke-linecap="round"/>
+        <!-- Scarf -->
+        <path d="M142 110 Q105 118 86 102 Q104 134 145 124 Z" fill="#fff8eb" stroke="#14233c" stroke-width="4"/>
+      </g>
+
+      <!-- Speech Banner -->
+      <rect x="38" y="34" width="350" height="62" rx="16" fill="#fff8eb" stroke="#14233c" stroke-width="5"/>
+      <text x="213" y="73" text-anchor="middle" font-family="'Trebuchet MS', sans-serif" font-size="24" font-weight="900" fill="#14233c">"Door locked? Build wings!"</text>
+
+      <!-- Bottom caption bar -->
+      <rect x="0" y="402" width="604" height="63" rx="14" fill="#14233c"/>
+      <text x="302" y="442" text-anchor="middle" font-family="'Trebuchet MS', sans-serif" font-size="23" font-weight="800" fill="#ffd166">LIFE DOESN'T HAPPEN TO YOU. YOU HAPPEN TO LIFE.</text>
+    </g>
+  </g>
+
+  <!-- SECTION 2: THE 5 HIGH-AGENCY RULES ("BRAIN SOFTWARE UPGRADES") -->
+  <g transform="translate(110, 862)">
+    <rect x="0" y="0" width="1580" height="62" rx="16" fill="#ffd166" stroke="#14233c" stroke-width="6"/>
+    <text x="790" y="41" text-anchor="middle" font-family="'Trebuchet MS', sans-serif" font-size="28" font-weight="900" letter-spacing="2" fill="#14233c">FIVE QUESTIONS TO ASK WHEN A PLAN GETS STUCK</text>
+
+    <!-- Row 1: 3 Cards (width 504 each, gap 34) -->
+    <!-- Rule 1 -->
+    <g transform="translate(0, 88)">
+      <rect x="0" y="0" width="504" height="275" rx="22" fill="#fff8eb" stroke="#14233c" stroke-width="7" filter="url(#cardShadow)"/>
+      <rect x="24" y="22" width="128" height="42" rx="12" fill="#b33e2e"/>
+      <text x="88" y="50" text-anchor="middle" font-family="'Trebuchet MS', sans-serif" font-size="21" font-weight="900" fill="#fff8eb">RULE #1</text>
+      <text x="26" y="106" font-family="Georgia, serif" font-size="31" font-weight="900" fill="#14233c">Is It a Law</text>
+      <text x="26" y="142" font-family="Georgia, serif" font-size="31" font-weight="900" fill="#14233c">or a Habit?</text>
+      <text x="26" y="188" font-family="'Trebuchet MS', sans-serif" font-size="21" font-weight="600" fill="#2a3f5f">Gravity is a real law. "We've never</text>
+      <text x="26" y="217" font-family="'Trebuchet MS', sans-serif" font-size="21" font-weight="600" fill="#2a3f5f">done that before" is just a habit.</text>
+      <text x="26" y="251" font-family="'Trebuchet MS', sans-serif" font-size="20" font-weight="800" fill="#b33e2e">Treat obstacles like puzzles!</text>
+    </g>
+
+    <!-- Rule 2 -->
+    <g transform="translate(538, 88)">
+      <rect x="0" y="0" width="504" height="275" rx="22" fill="#fff8eb" stroke="#14233c" stroke-width="7" filter="url(#cardShadow)"/>
+      <rect x="24" y="22" width="128" height="42" rx="12" fill="#2ec4b6"/>
+      <text x="88" y="50" text-anchor="middle" font-family="'Trebuchet MS', sans-serif" font-size="21" font-weight="900" fill="#14233c">RULE #2</text>
+      <text x="26" y="106" font-family="Georgia, serif" font-size="31" font-weight="900" fill="#14233c">"There's No Way" Means</text>
+      <text x="26" y="142" font-family="Georgia, serif" font-size="31" font-weight="900" fill="#14233c">Keep Looking!</text>
+      <text x="26" y="188" font-family="'Trebuchet MS', sans-serif" font-size="21" font-weight="600" fill="#2a3f5f">Two bicycle makers tested gliders</text>
+      <text x="26" y="217" font-family="'Trebuchet MS', sans-serif" font-size="21" font-weight="600" fill="#2a3f5f">before they flew a powered plane.</text>
+      <text x="26" y="251" font-family="'Trebuchet MS', sans-serif" font-size="20" font-weight="800" fill="#0f766e">Fold a wing. How far will it glide?</text>
+    </g>
+
+    <!-- Rule 3 -->
+    <g transform="translate(1076, 88)">
+      <rect x="0" y="0" width="504" height="275" rx="22" fill="#fff8eb" stroke="#14233c" stroke-width="7" filter="url(#cardShadow)"/>
+      <rect x="24" y="22" width="128" height="42" rx="12" fill="#14233c"/>
+      <text x="88" y="50" text-anchor="middle" font-family="'Trebuchet MS', sans-serif" font-size="21" font-weight="900" fill="#ffd166">RULE #3</text>
+      <text x="26" y="106" font-family="Georgia, serif" font-size="31" font-weight="900" fill="#14233c">There Are No</text>
+      <text x="26" y="142" font-family="Georgia, serif" font-size="31" font-weight="900" fill="#14233c">Magic "Grown-Ups"</text>
+      <text x="26" y="188" font-family="'Trebuchet MS', sans-serif" font-size="21" font-weight="600" fill="#2a3f5f">Every bridge, book, and game was</text>
+      <text x="26" y="217" font-family="'Trebuchet MS', sans-serif" font-size="21" font-weight="600" fill="#2a3f5f">made by curious humans figuring it</text>
+      <text x="26" y="251" font-family="'Trebuchet MS', sans-serif" font-size="20" font-weight="800" fill="#b33e2e">out as they went — just like you.</text>
+    </g>
+
+    <!-- Row 2: 2 Wide Cards (width 773 each, gap 34) -->
+    <!-- Rule 4 -->
+    <g transform="translate(0, 392)">
+      <rect x="0" y="0" width="773" height="238" rx="22" fill="#fff8eb" stroke="#14233c" stroke-width="7" filter="url(#cardShadow)"/>
+      <rect x="26" y="22" width="128" height="42" rx="12" fill="#ffd166" stroke="#14233c" stroke-width="3"/>
+      <text x="90" y="50" text-anchor="middle" font-family="'Trebuchet MS', sans-serif" font-size="21" font-weight="900" fill="#14233c">RULE #4</text>
+      <text x="176" y="53" font-family="Georgia, serif" font-size="34" font-weight="900" fill="#14233c">There's No "Normal"</text>
+      <text x="26" y="108" font-family="'Trebuchet MS', sans-serif" font-size="23" font-weight="600" fill="#2a3f5f">A suitcase used to be something you carried. Then someone</text>
+      <text x="26" y="142" font-family="'Trebuchet MS', sans-serif" font-size="23" font-weight="600" fill="#2a3f5f">tried adding wheels. What else could work a different way?</text>
+      <text x="26" y="196" font-family="'Trebuchet MS', sans-serif" font-size="22" font-weight="900" fill="#14233c">Ask someone to try your idea. What would they change?</text>
+    </g>
+
+    <!-- Rule 5 -->
+    <g transform="translate(807, 392)">
+      <rect x="0" y="0" width="773" height="238" rx="22" fill="#fff8eb" stroke="#14233c" stroke-width="7" filter="url(#cardShadow)"/>
+      <rect x="26" y="22" width="128" height="42" rx="12" fill="#b33e2e"/>
+      <text x="90" y="50" text-anchor="middle" font-family="'Trebuchet MS', sans-serif" font-size="21" font-weight="900" fill="#fff8eb">RULE #5</text>
+      <text x="176" y="53" font-family="Georgia, serif" font-size="34" font-weight="900" fill="#14233c">There Is Only NOW</text>
+      <text x="26" y="108" font-family="'Trebuchet MS', sans-serif" font-size="23" font-weight="600" fill="#2a3f5f">"Someday Island" isn't on any map! Don't wait until Monday,</text>
+      <text x="26" y="142" font-family="'Trebuchet MS', sans-serif" font-size="23" font-weight="600" fill="#2a3f5f">next summer, or when you're older to start building cool things.</text>
+      <text x="26" y="196" font-family="'Trebuchet MS', sans-serif" font-size="22" font-weight="900" fill="#b33e2e">Shrink the dream into Step 1 — and do Step 1 today!</text>
+    </g>
+  </g>
+
+  <!-- SECTION 3: ESCAPING THE 5 LOW-AGENCY QUICKSAND TRAPS -->
+  <g transform="translate(110, 1532)">
+    <rect x="0" y="0" width="1580" height="510" rx="26" fill="url(#navyCard)" stroke="#14233c" stroke-width="7" filter="url(#cardShadow)"/>
+    <text x="44" y="56" font-family="'Trebuchet MS', sans-serif" font-size="23" font-weight="800" letter-spacing="3" fill="#ffd166">PART 3 · SPOT &amp; ESCAPE THE 5 QUICKSAND TRAPS</text>
+    <text x="44" y="102" font-family="Georgia, serif" font-size="40" font-weight="900" fill="#fff8eb">When You Feel Stuck, Use the Escape Move:</text>
+
+    <!-- 5 Trap Columns (width 286 each, gap 15, start x=42) -->
+    <!-- Trap 1: Foggy Goal -->
+    <g transform="translate(42, 132)">
+      <rect x="0" y="0" width="286" height="338" rx="18" fill="#1f3a60" stroke="#38bdf8" stroke-width="4"/>
+      <rect x="18" y="18" width="250" height="44" rx="10" fill="#b33e2e"/>
+      <text x="143" y="48" text-anchor="middle" font-family="'Trebuchet MS', sans-serif" font-size="21" font-weight="900" fill="#fff8eb">1. FOGGY TRAP</text>
+      <text x="143" y="102" text-anchor="middle" font-family="'Trebuchet MS', sans-serif" font-size="19" font-weight="700" fill="#cbd5e1">"I kinda wanna do</text>
+      <text x="143" y="128" text-anchor="middle" font-family="'Trebuchet MS', sans-serif" font-size="19" font-weight="700" fill="#cbd5e1">something cool..."</text>
+      <line x1="28" y1="158" x2="258" y2="158" stroke="#38bdf8" stroke-width="2" stroke-dasharray="6 6"/>
+      <text x="143" y="194" text-anchor="middle" font-family="'Trebuchet MS', sans-serif" font-size="20" font-weight="900" fill="#ffd166">ESCAPE MOVE:</text>
+      <text x="143" y="228" text-anchor="middle" font-family="'Trebuchet MS', sans-serif" font-size="19" font-weight="700" fill="#fff8eb">Write ONE crystal-</text>
+      <text x="143" y="256" text-anchor="middle" font-family="'Trebuchet MS', sans-serif" font-size="19" font-weight="700" fill="#fff8eb">clear target on a</text>
+      <text x="143" y="284" text-anchor="middle" font-family="'Trebuchet MS', sans-serif" font-size="19" font-weight="700" fill="#fff8eb">sticky note with a</text>
+      <text x="143" y="312" text-anchor="middle" font-family="'Trebuchet MS', sans-serif" font-size="19" font-weight="800" fill="#2ec4b6">finish time!</text>
+    </g>
+
+    <!-- Trap 2: Over-Smart Excuses -->
+    <g transform="translate(344, 132)">
+      <rect x="0" y="0" width="286" height="338" rx="18" fill="#1f3a60" stroke="#38bdf8" stroke-width="4"/>
+      <rect x="18" y="18" width="250" height="44" rx="10" fill="#b33e2e"/>
+      <text x="143" y="48" text-anchor="middle" font-family="'Trebuchet MS', sans-serif" font-size="21" font-weight="900" fill="#fff8eb">2. EXCUSE TRAP</text>
+      <text x="143" y="102" text-anchor="middle" font-family="'Trebuchet MS', sans-serif" font-size="19" font-weight="700" fill="#cbd5e1">Inventing 20 clever</text>
+      <text x="143" y="128" text-anchor="middle" font-family="'Trebuchet MS', sans-serif" font-size="19" font-weight="700" fill="#cbd5e1">reasons not to try.</text>
+      <line x1="28" y1="158" x2="258" y2="158" stroke="#38bdf8" stroke-width="2" stroke-dasharray="6 6"/>
+      <text x="143" y="194" text-anchor="middle" font-family="'Trebuchet MS', sans-serif" font-size="20" font-weight="900" fill="#ffd166">ESCAPE MOVE:</text>
+      <text x="143" y="228" text-anchor="middle" font-family="'Trebuchet MS', sans-serif" font-size="19" font-weight="700" fill="#fff8eb">Keep it simple!</text>
+      <text x="143" y="256" text-anchor="middle" font-family="'Trebuchet MS', sans-serif" font-size="19" font-weight="700" fill="#fff8eb">Test a rough version</text>
+      <text x="143" y="284" text-anchor="middle" font-family="'Trebuchet MS', sans-serif" font-size="19" font-weight="700" fill="#fff8eb">before arguing why</text>
+      <text x="143" y="312" text-anchor="middle" font-family="'Trebuchet MS', sans-serif" font-size="19" font-weight="800" fill="#2ec4b6">it might fail.</text>
+    </g>
+
+    <!-- Trap 3: First-Idea Glue -->
+    <g transform="translate(646, 132)">
+      <rect x="0" y="0" width="286" height="338" rx="18" fill="#1f3a60" stroke="#38bdf8" stroke-width="4"/>
+      <rect x="18" y="18" width="250" height="44" rx="10" fill="#b33e2e"/>
+      <text x="143" y="48" text-anchor="middle" font-family="'Trebuchet MS', sans-serif" font-size="21" font-weight="900" fill="#fff8eb">3. GLUE TRAP</text>
+      <text x="143" y="102" text-anchor="middle" font-family="'Trebuchet MS', sans-serif" font-size="19" font-weight="700" fill="#cbd5e1">Stuck on Plan A</text>
+      <text x="143" y="128" text-anchor="middle" font-family="'Trebuchet MS', sans-serif" font-size="19" font-weight="700" fill="#cbd5e1">even when it breaks.</text>
+      <line x1="28" y1="158" x2="258" y2="158" stroke="#38bdf8" stroke-width="2" stroke-dasharray="6 6"/>
+      <text x="143" y="194" text-anchor="middle" font-family="'Trebuchet MS', sans-serif" font-size="20" font-weight="900" fill="#ffd166">ESCAPE MOVE:</text>
+      <text x="143" y="228" text-anchor="middle" font-family="'Trebuchet MS', sans-serif" font-size="19" font-weight="700" fill="#fff8eb">Love the GOAL,</text>
+      <text x="143" y="256" text-anchor="middle" font-family="'Trebuchet MS', sans-serif" font-size="19" font-weight="700" fill="#fff8eb">not your first</text>
+      <text x="143" y="284" text-anchor="middle" font-family="'Trebuchet MS', sans-serif" font-size="19" font-weight="700" fill="#fff8eb">plan. Brainstorm</text>
+      <text x="143" y="312" text-anchor="middle" font-family="'Trebuchet MS', sans-serif" font-size="19" font-weight="800" fill="#2ec4b6">3 wild backups!</text>
+    </g>
+
+    <!-- Trap 4: Worry Spin -->
+    <g transform="translate(948, 132)">
+      <rect x="0" y="0" width="286" height="338" rx="18" fill="#1f3a60" stroke="#38bdf8" stroke-width="4"/>
+      <rect x="18" y="18" width="250" height="44" rx="10" fill="#b33e2e"/>
+      <text x="143" y="48" text-anchor="middle" font-family="'Trebuchet MS', sans-serif" font-size="21" font-weight="900" fill="#fff8eb">4. WORRY LOOP</text>
+      <text x="143" y="102" text-anchor="middle" font-family="'Trebuchet MS', sans-serif" font-size="19" font-weight="700" fill="#cbd5e1">Replaying a mistake</text>
+      <text x="143" y="128" text-anchor="middle" font-family="'Trebuchet MS', sans-serif" font-size="19" font-weight="700" fill="#cbd5e1">over and over.</text>
+      <line x1="28" y1="158" x2="258" y2="158" stroke="#38bdf8" stroke-width="2" stroke-dasharray="6 6"/>
+      <text x="143" y="194" text-anchor="middle" font-family="'Trebuchet MS', sans-serif" font-size="20" font-weight="900" fill="#ffd166">ESCAPE MOVE:</text>
+      <text x="143" y="228" text-anchor="middle" font-family="'Trebuchet MS', sans-serif" font-size="19" font-weight="700" fill="#fff8eb">Turn worry into</text>
+      <text x="143" y="256" text-anchor="middle" font-family="'Trebuchet MS', sans-serif" font-size="19" font-weight="700" fill="#fff8eb">movement: ask</text>
+      <text x="143" y="284" text-anchor="middle" font-family="'Trebuchet MS', sans-serif" font-size="19" font-weight="700" fill="#fff8eb">"What's my next</text>
+      <text x="143" y="312" text-anchor="middle" font-family="'Trebuchet MS', sans-serif" font-size="19" font-weight="800" fill="#2ec4b6">5-minute action?"</text>
+    </g>
+
+    <!-- Trap 5: Giant Mountain -->
+    <g transform="translate(1250, 132)">
+      <rect x="0" y="0" width="286" height="338" rx="18" fill="#1f3a60" stroke="#38bdf8" stroke-width="4"/>
+      <rect x="18" y="18" width="250" height="44" rx="10" fill="#b33e2e"/>
+      <text x="143" y="48" text-anchor="middle" font-family="'Trebuchet MS', sans-serif" font-size="21" font-weight="900" fill="#fff8eb">5. GIANT PILE</text>
+      <text x="143" y="102" text-anchor="middle" font-family="'Trebuchet MS', sans-serif" font-size="19" font-weight="700" fill="#cbd5e1">Project feels way</text>
+      <text x="143" y="128" text-anchor="middle" font-family="'Trebuchet MS', sans-serif" font-size="19" font-weight="700" fill="#cbd5e1">too big to start.</text>
+      <line x1="28" y1="158" x2="258" y2="158" stroke="#38bdf8" stroke-width="2" stroke-dasharray="6 6"/>
+      <text x="143" y="194" text-anchor="middle" font-family="'Trebuchet MS', sans-serif" font-size="20" font-weight="900" fill="#ffd166">ESCAPE MOVE:</text>
+      <text x="143" y="228" text-anchor="middle" font-family="'Trebuchet MS', sans-serif" font-size="19" font-weight="700" fill="#fff8eb">Chop the mountain</text>
+      <text x="143" y="256" text-anchor="middle" font-family="'Trebuchet MS', sans-serif" font-size="19" font-weight="700" fill="#fff8eb">into pebbles. Pick</text>
+      <text x="143" y="284" text-anchor="middle" font-family="'Trebuchet MS', sans-serif" font-size="19" font-weight="700" fill="#fff8eb">up ONE pebble</text>
+      <text x="143" y="312" text-anchor="middle" font-family="'Trebuchet MS', sans-serif" font-size="19" font-weight="800" fill="#2ec4b6">right now!</text>
+    </g>
+  </g>
+
+  <!-- FOOTER CALLOUT: THE SECRET QUESTION + ATTRIBUTION -->
+  <g transform="translate(110, 2082)">
+    <rect x="0" y="0" width="1580" height="162" rx="24" fill="#ffd166" stroke="#14233c" stroke-width="7" filter="url(#cardShadow)"/>
+    <text x="44" y="54" font-family="'Trebuchet MS', sans-serif" font-size="23" font-weight="900" letter-spacing="2" fill="#b33e2e">A QUESTION FOR DINNER TONIGHT</text>
+    <text x="44" y="102" font-family="Georgia, serif" font-size="37" font-weight="900" fill="#14233c">"What did you try today? What surprised you?</text>
+    <text x="44" y="142" font-family="Georgia, serif" font-size="37" font-weight="900" fill="#14233c">What will you try tomorrow?"</text>
+
+    <!-- Stamp badge on right -->
+    <g transform="translate(1365, 22)">
+      <rect x="0" y="0" width="182" height="118" rx="18" fill="#14233c"/>
+      <text x="91" y="46" text-anchor="middle" font-family="'Trebuchet MS', sans-serif" font-size="22" font-weight="900" fill="#ffd166">18 × 24 IN</text>
+      <text x="91" y="76" text-anchor="middle" font-family="'Trebuchet MS', sans-serif" font-size="17" font-weight="700" fill="#fff8eb">BEDROOM &amp;</text>
+      <text x="91" y="99" text-anchor="middle" font-family="'Trebuchet MS', sans-serif" font-size="17" font-weight="700" fill="#2ec4b6">CLASS EDITION</text>
+    </g>
+  </g>
+
+  <!-- Credit Line at Bottom Margin -->
+  <text x="900" y="2288" text-anchor="middle" font-family="'Trebuchet MS', 'Segoe UI', Arial, sans-serif" font-size="21" font-weight="700" fill="#14233c">
+    Adapted for kids from George Mack's "High Agency in 30 Minutes" (highagency.com) · Free open-source print edition (MIT)
+  </text>
+</svg>
